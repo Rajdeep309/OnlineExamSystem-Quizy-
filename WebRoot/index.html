@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Education Revolution</title>
+
+    <!-- Link Google Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+            line-height: 1.6;
+            padding-top: 70px;
+        }
+
+        h1, h2, h3 {
+            font-weight: 600;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* Header Section */
+        header {
+            background: linear-gradient(135deg, #4caf50, #42a5f5);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 4.5rem;
+            letter-spacing: 2px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        header p {
+            font-size: 1.5rem;
+            margin-top: 20px;
+            animation: fadeIn 2s ease-in-out 0.5s;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #333;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 10px;
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ff9800;
+            transform: translateY(-3px);
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 50px;
+            text-align: center;
+            margin: 40px 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            animation: fadeInUp 1.5s ease-in-out;
+        }
+
+        .main-content h2 {
+            font-size: 2.8rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .main-content p {
+            font-size: 1.2rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .main-content .buttons {
+            display: inline-block;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .main-content .buttons a {
+            padding: 20px 40px;
+            margin: 10px;
+            display: inline-block;
+            font-size: 1.2rem;
+            border-radius: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .main-content .buttons .admin-login-btn {
+            background-color: #ff5722;
+            color: white;
+        }
+
+        .main-content .buttons .admin-login-btn:hover {
+            background-color: #e64a19;
+            transform: translateY(-3px);
+        }
+
+        .main-content .buttons .login-btn {
+            background-color: #4caf50;
+            color: white;
+        }
+
+        .main-content .buttons .login-btn:hover {
+            background-color: #388e3c;
+            transform: translateY(-3px);
+        }
+
+        .main-content .buttons .register-btn {
+            background-color: #42a5f5;
+            color: white;
+        }
+
+        .main-content .buttons .register-btn:hover {
+            background-color: #1976d2;
+            transform: translateY(-3px);
+        }
+
+        /* About Section */
+        .about-section {
+            background-color: #ffffff;
+            padding: 50px 20px;
+            text-align: center;
+            margin: 30px auto;
+            width: 80%;
+            max-width: 1000px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            animation: fadeInUp 1.5s ease-in-out;
+        }
+
+        .about-section h2 {
+            font-size: 2.5rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .about-section p {
+            font-size: 1.2rem;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Motivational Hindi Quotes */
+        .quotes-section {
+            background-color: #f1f8e9;
+            padding: 40px 20px;
+            margin-top: 40px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .quotes-section h3 {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .quotes-section blockquote {
+            font-size: 1.5rem;
+            color: #555;
+            font-style: italic;
+            border-left: 5px solid #4caf50;
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        /* Footer Section */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        footer a {
+            color: #ff9800;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 3rem;
+            }
+
+            header p {
+                font-size: 1.2rem;
+            }
+
+            .main-content h2 {
+                font-size: 2rem;
+            }
+
+            .about-section h2 {
+                font-size: 2rem;
+            }
+
+            .about-section p {
+                font-size: 1rem;
+            }
+
+            .quotes-section h3 {
+                font-size: 1.5rem;
+            }
+
+            .quotes-section blockquote {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Welcome to Education Revolution</h1>
+        <p>Your gateway to interactive learning and innovative education resources</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="jsp/students/about.jsp">About</a></li>
+            <li><a href="jsp/students/contact.jsp">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <h2>Learn, Grow, and Achieve</h2>
+        <p>Our mission is to make education accessible to everyone, whether you're preparing for exams, learning new skills, or exploring a new hobby. Join us in our journey to empower students globally.</p>
+
+        <div class="buttons">
+            <!-- Admin Login Button -->
+            <a href="jsp/students/adminlogin.jsp" class="admin-login-btn">
+                Admin Login
+            </a>
+
+            <!-- Student Login Button -->
+            <a href="jsp/students/studentlogin.jsp" class="login-btn">
+                Student Login
+            </a>
+
+            <!-- Student Register Button -->
+            <a href="jsp/students/insertstudent.jsp" class="register-btn">
+                Student Register
+            </a>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div class="about-section">
+        <h2>About Us</h2>
+        <p>At Education Revolution, we provide the best tools to help students reach their full potential. Our resources are designed to make learning fun, engaging, and effective. We believe education is the key to success, and we are here to support you at every step of your learning journey.</p>
+    </div>
+
+    <!-- Motivational Hindi Quotes Section -->
+    <div class="quotes-section">
+        <h3>Motivational Hindi Quotes</h3>
+        <blockquote>"शिक्षा सबसे शक्तिशाली हथियार है जिसे आप दुनिया को बदलने के लिए उपयोग कर सकते हैं।" - महात्मा गांधी</blockquote>
+        <blockquote>"जो कुछ भी आप सोच सकते हैं, वह संभव है।" - स्वामी विवेकानंद</blockquote>
+        <blockquote>"सपने वो नहीं जो हम सोते वक्त देखते हैं, सपने वो हैं जो हमें सोने नहीं देते।" - ए. पी. जे. अब्दुल कलाम</blockquote>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 Education Revolution. All Rights Reserved.</p>
+        <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </footer>
+
+</body>
+
+</html>
